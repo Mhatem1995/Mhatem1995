@@ -15,3 +15,5 @@ I'm a full-stack developer based in Egypt. I build web apps, mobile apps and Wor
 [SPM by Marwan](https://wordpress.org/plugins/spm-by-marwan/), a WordPress plugin for diagnostics, performance profiling and security checks.
 
 **Stack:** React, Next.js, TypeScript, Node.js, MySQL, PHP, WordPress, WooCommerce, React Native and Expo.
+
+Work with me: [Upwork](https://www.upwork.com/freelancers/~01a2e12965b0fce804)
